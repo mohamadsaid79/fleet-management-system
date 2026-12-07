@@ -56,7 +56,8 @@ COPY --chown=fleetmgr:fleetmgr gunicorn_config.py ./
 
 # Create data directory for SQLite
 RUN mkdir -p /app/data && chown -R fleetmgr:fleetmgr /app/data
-
+COPY --chown=fleetmgr:fleetmgr main.py cli.py __init__.py simulator.py ./
+COPY --chown=fleetmgr:fleetmgr gunicorn_config.py ./
 # Environment variables — production defaults
 ENV API_HOST=0.0.0.0 \
     API_PORT=8000 \
