@@ -1,4 +1,6 @@
-# 🚗 Fleet Management System — Automotive Telematics
+# Fleet Management System — Automotive Telematics
+
+> **Forked & Customized by [Mohamad Said](https://github.com/mohamadsaid79)** | Originally created by [Sachin Arora](https://github.com/sachnaror/fleet-management-system).
 
 A comprehensive **Python-based fleet management platform** with real-time vehicle telematics, designed for the automotive sector.
 
@@ -489,17 +491,24 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ---
 
-## 📄 License
+## 📄 License & Attribution
 
-Copyright 2026 **Sachin Arora**
+Copyright 2026 Sachin Arora  
+Modifications Copyright 2026 [Mohamad Said](https://github.com/mohamadsaid79)
 
-This project is licensed under the **Apache License 2.0** — see the [LICENSE](LICENSE) and [NOTICE](NOTICE) files for details.
+This project is licensed under the Apache License 2.0 — see the LICENSE and NOTICE files for details.
 
-**Attribution Required:** If you use, modify, or distribute this software, you must give appropriate credit to the original author. See the [NOTICE](NOTICE) file for attribution requirements.
+> **Attribution Required:** If you use, modify, or distribute this software, you must give appropriate credit to the original author. See the NOTICE file for attribution requirements.
+
+### ✨ Custom Modifications by Mohamad Said
+- **Live Map Tiles:** Replaced CARTO basemap with key-free Esri Dark Gray tiles and fixed CSS reset rules (`templates/fleet_map.html`).
+- **Cairo Localization:** Updated default GPS simulation and map center coordinates to Cairo, Egypt (`simulator.py`, `templates/fleet_map.html`).
+- **FastAPI Compatibility:** Updated `TemplateResponse` parameter order for Starlette/FastAPI (`api/dashboard.py`).
+- **Docker Packaging:** Added `simulator.py` to the production runtime stage in `Dockerfile`.
 
 ---
 
-<p align="center">
-  Built with ❤️ by <strong>Sachin Arora</strong> for the Automotive Industry<br>
-  <strong>Fleet Management System</strong> — Real-time Telematics for Smarter Fleets
-</p>
+**Originally built with ❤️ by Sachin Arora for the Automotive Industry**  
+**Modified & maintained by [Mohamad Said](https://github.com/mohamadsaid79)**
+
+*Fleet Management System — Real-time Telematics for Smarter Fleets*

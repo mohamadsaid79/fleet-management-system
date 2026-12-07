@@ -23,7 +23,7 @@ logger = logging.getLogger(__name__)
 class VehicleSimulator:
     """Simulates a single vehicle's telematics data."""
 
-    def __init__(self, vehicle_id: int, start_lat: float = 28.6139, start_lon: float = 77.2090):
+    def __init__(self, vehicle_id: int, start_lat: float = 30.0444, start_lon: float = 31.2357):
         self.vehicle_id = vehicle_id
         self.lat = start_lat + random.uniform(-0.02, 0.02)
         self.lon = start_lon + random.uniform(-0.02, 0.02)
